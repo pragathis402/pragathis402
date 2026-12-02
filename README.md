@@ -86,13 +86,9 @@ I enjoy turning ideas into working products, from responsive web interfaces to c
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=How%20I%20Build&height=80&fontSize=34&desc=From%20idea%20to%20deployment&descSize=14&descAlignY=75&descAlign=50" alt="How I Build" />
 </div>
 
-```mermaid
-flowchart LR
-    A(["💡 Idea"]) --> B(["🎨 Frontend<br/>React · HTML · CSS"])
-    B --> C(["⚙️ Backend<br/>Node · Flask · FastAPI"])
-    C --> D(["🧠 Intelligence<br/>TensorFlow · OpenCV"])
-    D --> E(["🚢 Deploy<br/>Docker · Jenkins · K8s"])
-```
+<div align="center">
+<img src="./assets/how-i-build.svg" alt="How I build: Idea, Frontend, Backend, Intelligence, Deploy" width="100%" />
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 

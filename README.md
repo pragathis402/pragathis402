@@ -1,94 +1,111 @@
 <div align="center">
 
-# Pragathiswaran K
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=Pragathiswaran%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Enthusiast&descSize=18&descAlignY=60" alt="Header banner" width="100%" />
 
-### Software Engineering Student · Full-Stack Developer · AI/ML Enthusiast
-
-*Building intelligent applications and practical software solutions.*
+<img src="./assets/profile.png" alt="Pragathiswaran K" width="170" />
 
 <br />
 
-<a href="https://portfolio-newv1.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
 <a href="https://github.com/pragathis402">
-  <img src="https://img.shields.io/badge/GitHub-pragathis402-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Software+Engineering+Student+%40+VIT+Vellore;Full-Stack+Developer;AI+%2F+ML+%26+Computer+Vision+Enthusiast;Turning+ideas+into+intelligent+solutions" alt="Typing animation" />
 </a>
-<a href="https://www.linkedin.com/">
-  <img src="https://www.linkedin.com/in/pragathiswarank?utm_source=share_via&utm_content=profile&utm_medium=member_android" alt="LinkedIn" />
-</a>
+
+<br />
+
+<a href="https://portfolio-newv1.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/pragathis402"><img src="https://img.shields.io/badge/GitHub-pragathis402-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/pragathiswarank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=pragathis402&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-## About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
-I'm a Software Engineering student at **VIT Vellore** with a strong interest in full-stack development and applied artificial intelligence. I enjoy turning ideas into working products, from responsive web interfaces to computer-vision systems that solve real problems.
+<p align="center">
+I'm a Software Engineering student at <b>VIT Vellore</b> with a strong interest in full-stack development and applied artificial intelligence.<br />
+I enjoy turning ideas into working products, from responsive web interfaces to computer-vision systems that solve real problems.
+</p>
 
-| | |
-|---|---|
-| 🎓 **Education** | Software Engineering at VIT Vellore |
-| 💻 **Core Focus** | Full-Stack Web Development |
-| 🤖 **Exploring** | Machine Learning, Deep Learning, Computer Vision |
-| 🚀 **Approach** | Building real-world applications with modern technologies |
-| 🌱 **Mindset** | Continuous learning, experimentation and improvement |
+<p align="center">
+🎓 Studying Software Engineering at <b>VIT Vellore</b><br />
+💻 Focused on <b>Full-Stack Web Development</b><br />
+🤖 Exploring <b>Machine Learning, Deep Learning &amp; Computer Vision</b><br />
+🚀 Building real-world applications with modern technologies<br />
+🌱 Continuously learning, experimenting and improving
+</p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-## Technical Skills
+<h2 align="center">🛠️ Tech Stack</h2>
 
-| Category | Technologies |
-|:---------|:-------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
-| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **AI / ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square) |
-| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
+<div align="center">
 
----
+**Languages**<br />
+<img src="https://skillicons.dev/icons?i=py,java,js&theme=dark" alt="Languages" />
 
-## Featured Projects
+**Frontend**<br />
+<img src="https://skillicons.dev/icons?i=react,html,css,vite&theme=dark" alt="Frontend" />
+
+**Backend & Database**<br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb&theme=dark" alt="Backend and Database" />
+
+**AI / ML & Computer Vision**<br />
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" alt="AI and ML" />
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge" alt="MediaPipe" height="48" />
+
+**Tools & DevOps**<br />
+<img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,kubernetes&theme=dark" alt="Tools and DevOps" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
+
+<h2 align="center">🚀 Featured Projects</h2>
 
 ### 🧘 AI-Based Physiotherapy Using Deep Learning
-> An AI-assisted rehabilitation platform that analyzes patient movement in real time.
 
-- Real-time pose tracking and movement recognition
-- Exercise analysis to support guided rehabilitation
+An AI-assisted rehabilitation platform that analyzes patient movement in real time.
 
-**Tech Stack:** `Python` · `Flask` · `MediaPipe` · `Deep Learning` · `CNN / LSTM`
-**Repository:** [View Project →](https://github.com/pragathis402/Ai-physiotherapy_Deep_Learning)
+✅ Real-time pose tracking and movement recognition<br />
+✅ Exercise analysis to support guided rehabilitation
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" /> <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/CNN%20%2F%20LSTM-5C3EE8?style=flat-square" />
+
+<a href="https://github.com/pragathis402/Ai-physiotherapy_Deep_Learning"><img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" /></a>
 
 <br />
 
 ### 🛡️ Invigil AI – Smart Exam Portal
-> A full-stack examination platform with intelligent, computer-vision-based monitoring.
 
-- Role-based dashboards for different user types
-- Timed assessments
-- Computer-vision-based exam monitoring
+A full-stack examination platform with intelligent, computer-vision-based monitoring.
 
-**Tech Stack:** `React` · `Node.js` · `MongoDB` · `FastAPI` · `Computer Vision`
-**Repository:** [View Project →](https://github.com/pragathis402/invigil-ai-exam-portal)
+✅ Role-based dashboards for different user types<br />
+✅ Timed assessments<br />
+✅ Computer-vision-based exam monitoring
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+
+<a href="https://github.com/pragathis402/invigil-ai-exam-portal"><img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" /></a>
 
 <br />
 
-
-
 ### 🛢️ Sri Kanniyamman Oil Mill
-> An e-commerce application for browsing and ordering products online.
 
-- Product listings and shopping cart
-- Order management
-- Email notifications
+An e-commerce application for browsing and ordering products online.
 
-**Tech Stack:** `Node.js` · `Express` · `MongoDB` · `Nodemailer`
-**Repository:** [View Project →](https://github.com/pragathis402/kanniyamman-oil-mill-new)
+✅ Product listings and shopping cart<br />
+✅ Order management<br />
+✅ Email notifications
 
----
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Nodemailer-22B573?style=flat-square" />
 
-## GitHub Statistics
+<a href="https://github.com/pragathis402/kanniyamman-oil-mill-new"><img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
@@ -99,28 +116,34 @@ I'm a Software Engineering student at **VIT Vellore** with a strong interest in 
 
 <img src="https://streak-stats.demolab.com?user=pragathis402&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 
+<br />
+
+<img src="https://github-profile-trophy.vercel.app/?username=pragathis402&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pragathis402&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-## Let's Connect
+<h2 align="center">🤝 Let's Connect</h2>
 
-I'm always open to discussing projects, internships and collaboration opportunities.
+<p align="center">I'm always open to discussing projects, internships and collaboration opportunities.</p>
 
 <div align="center">
 
-<a href="https://pragathiswaranportfoliov2.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-newv1.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/pragathis402"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/pragathiswarank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-</div>
-
----
-
-<div align="center">
+<br /><br />
 
 *"Turning ideas into intelligent solutions through code."*
 
 ⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" alt="Footer banner" width="100%" />
 
 </div>

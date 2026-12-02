@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="assets/profile-card.svg" alt="Pragathiswaran K - Integrated M.Tech Software Engineering Student at VIT Vellore" width="100%" />
+
 
 <br />
 

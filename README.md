@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=Pragathiswaran%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Enthusiast&descSize=18&descAlignY=60" alt="Header banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Pragathiswaran%20K&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Enthusiast&descSize=18&descAlignY=60&animation=fadeIn" alt="Header banner" width="100%" />
 
 <img src="./assets/profile.png" alt="Pragathiswaran K" width="170" />
 
@@ -12,6 +12,13 @@
 
 <br />
 
+<img src="https://img.shields.io/badge/VIT-Vellore-2563EB?style=flat-square&logo=academia&logoColor=white" alt="VIT Vellore" />
+<img src="https://img.shields.io/badge/Focus-Full--Stack-339933?style=flat-square&logo=react&logoColor=white" alt="Full-Stack" />
+<img src="https://img.shields.io/badge/Exploring-AI%20%2F%20ML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="AI/ML" />
+<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaboration-success?style=flat-square" alt="Open to opportunities" />
+
+<br /><br />
+
 <a href="https://portfolio-newv1.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/pragathis402"><img src="https://img.shields.io/badge/GitHub-pragathis402-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/pragathiswarank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -21,7 +28,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-<h2 align="center">👨‍💻 About Me</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=About%20Me&height=80&fontSize=34&desc=Who%20I%20am%20and%20what%20I%20build&descSize=14&descAlignY=75&descAlign=50" alt="About Me" />
+</div>
 
 <p align="center">
 I'm a Software Engineering student at <b>VIT Vellore</b> with a strong interest in full-stack development and applied artificial intelligence.<br />
@@ -38,9 +47,21 @@ I enjoy turning ideas into working products, from responsive web interfaces to c
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=Currently&height=80&fontSize=34&desc=What%20I%27m%20up%20to%20right%20now&descSize=14&descAlignY=75&descAlign=50" alt="Currently" />
+</div>
+
+<p align="center">
+🔭 Building intelligent full-stack applications<br />
+🧠 Exploring deep learning and computer vision<br />
+⚙️ Learning containerization and CI/CD with Docker, Jenkins and Kubernetes<br />
+🤝 Open to internships, projects and collaboration
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=Tech%20Stack&height=80&fontSize=34&desc=Tools%20and%20technologies%20I%20work%20with&descSize=14&descAlignY=75&descAlign=50" alt="Tech Stack" />
 
 **Languages**<br />
 <img src="https://skillicons.dev/icons?i=py,java,js&theme=dark" alt="Languages" />
@@ -57,12 +78,27 @@ I enjoy turning ideas into working products, from responsive web interfaces to c
 
 **Tools & DevOps**<br />
 <img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,kubernetes&theme=dark" alt="Tools and DevOps" />
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-<h2 align="center">🚀 Featured Projects</h2>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=How%20I%20Build&height=80&fontSize=34&desc=From%20idea%20to%20deployment&descSize=14&descAlignY=75&descAlign=50" alt="How I Build" />
+</div>
+
+```mermaid
+flowchart LR
+    A(["💡 Idea"]) --> B(["🎨 Frontend<br/>React · HTML · CSS"])
+    B --> C(["⚙️ Backend<br/>Node · Flask · FastAPI"])
+    C --> D(["🧠 Intelligence<br/>TensorFlow · OpenCV"])
+    D --> E(["🚢 Deploy<br/>Docker · Jenkins · K8s"])
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=Featured%20Projects&height=80&fontSize=34&desc=Selected%20work&descSize=14&descAlignY=75&descAlign=50" alt="Featured Projects" />
+</div>
 
 ### 🧘 AI-Based Physiotherapy Using Deep Learning
 
@@ -105,9 +141,8 @@ An e-commerce application for browsing and ordering products online.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-<h2 align="center">📊 GitHub Analytics</h2>
-
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=GitHub%20Analytics&height=80&fontSize=34&desc=Activity%20and%20contributions&descSize=14&descAlignY=75&descAlign=50" alt="GitHub Analytics" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=pragathis402&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pragathis402&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
@@ -124,21 +159,29 @@ An e-commerce application for browsing and ordering products online.
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=pragathis402&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pragathis402/pragathis402/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pragathis402/pragathis402/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/pragathis402/pragathis402/output/github-snake.svg" width="100%" />
+</picture>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=2&section=header" width="100%" alt="" />
 
-<h2 align="center">🤝 Let's Connect</h2>
-
-<p align="center">I'm always open to discussing projects, internships and collaboration opportunities.</p>
-
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2563EB&text=Let%27s%20Connect&height=80&fontSize=34&desc=Open%20to%20projects%2C%20internships%20and%20collaboration&descSize=14&descAlignY=75&descAlign=50" alt="Let's Connect" />
 
 <a href="https://portfolio-newv1.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/pragathis402"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/pragathiswarank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br /><br />
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote" />
+
+<br />
 
 *"Turning ideas into intelligent solutions through code."*
 

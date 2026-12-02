@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Pragathiswaran%20K&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Enthusiast&descSize=18&descAlignY=60&animation=fadeIn" alt="Header banner" width="100%" />
 
-<img src="./assets/profile.png" alt="Pragathiswaran K" width="170" />
+<img src="assets/profile.png.jpeg" alt="Pragathiswaran K" width="170" />
 
 <br />
 

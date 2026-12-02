@@ -9,7 +9,7 @@
 <br />
 
 <a href="https://github.com/pragathis402">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Software+Engineering+Student+%40+VIT+Vellore;Full-Stack+Developer;AI+%2F+ML+%26+Computer+Vision+Enthusiast;Turning+ideas+into+intelligent+solutions" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Software+Engineering+Student+%40+VIT+Vellore;Full-Stack+Developer;AI+%2F+ML+Enthusiast;Turning+ideas+into+intelligent+solutions" alt="Typing animation" />
 </a>
 
 <br /><br />

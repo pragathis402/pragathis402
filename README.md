@@ -64,7 +64,7 @@ I enjoy turning ideas into working products, from responsive web interfaces to c
 **Backend & Database**<br />
 <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb&theme=dark" alt="Backend and Database" />
 
-**AI / ML<br />
+**AI / ML**<br />
 <img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" alt="AI and ML" />
 <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge" alt="MediaPipe" height="48" />
 

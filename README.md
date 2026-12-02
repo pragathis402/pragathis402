@@ -33,7 +33,7 @@ I enjoy turning ideas into working products, from responsive web interfaces to c
 <p align="center">
 🎓 Studying Software Engineering at <b>VIT Vellore</b><br />
 💻 Focused on <b>Full-Stack Web Development</b><br />
-🤖 Exploring <b>Machine Learning, Deep Learning &amp;<br />
+🤖 Exploring <b>Machine Learning, Deep Learning &amp; Computer Vision</b><br />
 🚀 Building real-world applications with modern technologies<br />
 🌱 Continuously learning, experimenting and improving
 </p>

@@ -8,14 +8,14 @@
 
 <br />
 
-<a href="https://pragathiswaranportfoliov2.netlify.app/">
+<a href="https://portfolio-newv1.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://github.com/pragathis402">
   <img src="https://img.shields.io/badge/GitHub-pragathis402-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://www.linkedin.com/in/pragathiswarank?utm_source=share_via&utm_content=profile&utm_medium=member_android" alt="LinkedIn" />
 </a>
 
 </div>
@@ -74,16 +74,7 @@ I'm a Software Engineering student at **VIT Vellore** with a strong interest in 
 
 <br />
 
-### 🌾 KrishiMind – Smart Agriculture Dashboard
-> An interactive dashboard that makes agricultural data easy to explore.
 
-- 3D visualization components
-- Interactive data visualization
-
-**Tech Stack:** `HTML` · `CSS` · `JavaScript` · `Three.js` · `Chart.js`
-**Repository:** [View Project →](https://github.com/pragathis402/NEW-AI-CHATBOT)
-
-<br />
 
 ### 🛢️ Sri Kanniyamman Oil Mill
 > An e-commerce application for browsing and ordering products online.
